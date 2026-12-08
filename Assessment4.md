@@ -1,6 +1,6 @@
 # Literature Review: AI and IoT in Smart Transportation Systems
  
-**Unit:** MIT653 Research Methods | **Group:** 3 | **Trimester:** 3, 2026 
+**Unit:** MIT653 Research Methods | **Group:** 3 | **Trimester:** 3, 2026  
  
 **Research question:** How is artificial intelligence applied in IoT-based smart transportation systems, and what are the main benefits and limitations?
  
