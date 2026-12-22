@@ -13,4 +13,4 @@ The following is a proposed work schedule for our group. The sections are divide
 | Combine sections and check consistency                          | All members        | 31 Dec 2026 | 02 Jan 2027 | Complete first draft of proposal                   |
 | Review references, formatting and academic writing              | Bipin Gupta        | 03 Jan 2027 | 05 Jan 2027 | Corrected references and formatted report          |
 | Final proofreading and approval                                 | All members        | 06 Jan 2027 | 07 Jan 2027 | Final group-approved proposal                      |
-| Upload final proposal and schedule evidence to GitHub           | Bishal Thapa       | 08 Jan 2027 | 08 Jan 2027 | Repository updated with final files and screenshot |
+| Upload final proposal and schedule evidence to GitHub           | Bishal Thapa       | 08 Jan 2027 | 08 Jan 2027 | Repository updated with final files and screenshot|
